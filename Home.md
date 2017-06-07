@@ -1,6 +1,6 @@
 Welcome to the metadata-application-profile wiki!
 
-1. [**Open Collections Metadata Application Profile (OC MAP)**](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP))
+1. [**## Open Collections Metadata Application Profile (OC MAP)**](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP))
 
    1.1 [Introduction](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#11-introduction)
 
