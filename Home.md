@@ -14,7 +14,7 @@ Welcome to the metadata-application-profile wiki!
 
 2. [**OC MAP Classes and Properties**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties)
 
-   2.1 [Core Classes](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#21-core-classes)
+   2.1 [**Core Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#21-core-classes)
 
       2.1.1 [oc:SourceResource](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#211-ocsourceresource)
 
@@ -22,7 +22,7 @@ Welcome to the metadata-application-profile wiki!
 
       2.1.3 [ore:Aggregation](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#213-oreaggregation)
 
-   2.2 Other local classes
+   2.2 **Other local classes**
 
       2.2.1 oc:ArtifactDescription
 
@@ -40,7 +40,7 @@ Welcome to the metadata-application-profile wiki!
 
       2.2.8 oc:ThesisDescription
 
-   2.3. Context Classes
+   2.3. **Context Classes**
 
       2.3.1 dcmiType:Collection
 
