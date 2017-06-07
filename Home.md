@@ -1,6 +1,6 @@
 Welcome to the metadata-application-profile wiki!
 
-1. [## Open Collections Metadata Application Profile (OC MAP)](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP))
+1. [**Open Collections Metadata Application Profile (OC MAP)**](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP))
 
    1.1 [Introduction](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#11-introduction)
 
@@ -12,7 +12,7 @@ Welcome to the metadata-application-profile wiki!
 
    1.5 [Other local classes](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#15-other-local-classes)
 
-2. [OC MAP Classes and Properties](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties)
+2. [**OC MAP Classes and Properties**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties)
 
    2.1 [Core Classes](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#21-core-classes)
 
@@ -62,6 +62,6 @@ Welcome to the metadata-application-profile wiki!
 
       2.3.1 vivo:ThesisDegree
 
-3. [Search indexing and display of properties in OC](https://github.com/ubc-library/metadata-application-profile/wiki/3.-Search-indexing-and-display-of-properties-in-OC)
-4. [Crosswalks to repositories](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories)
+3. [**Search indexing and display of properties in OC**](https://github.com/ubc-library/metadata-application-profile/wiki/3.-Search-indexing-and-display-of-properties-in-OC)
+4. [**Crosswalks to repositories**](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories)
 
