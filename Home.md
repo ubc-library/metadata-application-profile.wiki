@@ -17,7 +17,9 @@ Welcome to the metadata-application-profile wiki!
    2.1 [Core Classes](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#21-core-classes)
 
       2.1.1 [oc:SourceResource](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#211-ocsourceresource)
+
       2.1.2 [oc:WebResource](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#212-ocwebresource)
+
       2.1.3 [ore:Aggregation](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#213-oreaggregation)
 
    2.2 Other local classes
