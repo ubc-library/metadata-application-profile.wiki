@@ -16,7 +16,7 @@
 
 ### 2. [**OC MAP Classes and Properties**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties)
 
-2.1 [**Core Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#21-core-classes)
+**2.1** [**Core Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#21-core-classes)
 
 2.1.1 [oc:SourceResource](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#211-ocsourceresource)
 
@@ -24,7 +24,7 @@
 
 2.1.3 [ore:Aggregation](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#213-oreaggregation)
 
-2.2 [**Other local classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#22-other-local-classes)
+**2.2** [**Other local classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#22-other-local-classes)
 
 2.2.1 [oc:ArtifactDescription](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#221-ocartifactdescription)
 
@@ -42,7 +42,7 @@
 
 2.2.8 [oc:ThesisDescription](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#228-octhesisdescription)
 
-2.3. [**Context Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#23-context-classes)
+**2.3.** [**Context Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#23-context-classes)
 
 2.3.1 [dcmiType:Collection](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#231-dcmitypecollection)
 
@@ -64,7 +64,7 @@
 
 2.3.10 [vivo:ThesisDegree](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#231-vivothesisdegree)
 
-2.4 [**Annotation Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#24-annotation-classes)
+**2.4** [**Annotation Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#24-annotation-classes)
 
 2.4.1 [oc:AnnotationContainer](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#241-ocannotationcontainer)
 
