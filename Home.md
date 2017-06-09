@@ -1,4 +1,4 @@
-# Open Collections Metadata Application Profile (OC MAP)
+# 1. Open Collections Metadata Application Profile (OC MAP)
 
 ## 1.1 Introduction
 
