@@ -62,7 +62,22 @@ Welcome to the metadata-application-profile wiki!
 
       2.3.10 [vivo:ThesisDegree](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#231-vivothesisdegree)
 
+   2.4 [**Annotation Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#24-annotation-classes)
+
+      2.4.1 [oc:AnnotationContainer](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#241-ocannotationcontainer)
+
+      2.4.2 [oa:Annotation](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#242-oaannotation)
+
+      2.4.3 [cnt:ContentAsText](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#243-cntcontentastext)
+
 3. [**Search indexing and display of properties in OC**](https://github.com/ubc-library/metadata-application-profile/wiki/3.-Search-indexing-and-display-of-properties-in-OC)
 
 4. [**Crosswalks to repositories**](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories)
 
+   4.1 [AtoM](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#atom)
+
+   4.2 [CDM](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#contentdm)
+
+   4.3 [DSpace](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#dspace)
+
+   4.4 [Dataverse](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#dataverse)
