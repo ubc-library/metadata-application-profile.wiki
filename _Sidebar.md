@@ -1,4 +1,4 @@
-1. [**Open Collections Metadata Application Profile (OC MAP)**](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP))
+## 1. [**Open Collections Metadata Application Profile (OC MAP)**](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP))
 
    1.1 [Introduction](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#11-introduction)
 
@@ -12,9 +12,9 @@
 
    1.6 [Annotation Classes](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#16-annotation-classes)
 
-2. [**OC MAP Classes and Properties**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties)
+## 2. [**OC MAP Classes and Properties**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties)
 
-   2.1 [**Core Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#21-core-classes)
+### 2.1 [**Core Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#21-core-classes)
 
       2.1.1 [oc:SourceResource](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#211-ocsourceresource)
 
