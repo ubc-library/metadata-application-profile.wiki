@@ -10,6 +10,8 @@
 
    1.5 [Other local classes](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#15-other-local-classes)
 
+   1.6 [Annotation Classes](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#16-annotation-classes)
+
 2. [**OC MAP Classes and Properties**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties)
 
    2.1 [**Core Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#21-core-classes)
