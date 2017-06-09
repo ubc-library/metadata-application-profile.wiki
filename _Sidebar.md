@@ -58,7 +58,7 @@
 
       2.3.9 [vivo:EducationalProcess](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#239-vivoeducationalprocess)
 
-      2.3.1 [vivo:ThesisDegree](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#231-vivothesisdegree)
+      2.3.10 [vivo:ThesisDegree](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#231-vivothesisdegree)
 
 3. [**Search indexing and display of properties in OC**](https://github.com/ubc-library/metadata-application-profile/wiki/3.-Search-indexing-and-display-of-properties-in-OC)
 
