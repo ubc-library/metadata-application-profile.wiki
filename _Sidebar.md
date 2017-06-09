@@ -1,16 +1,16 @@
-### 1. [**Open Collections Metadata Application Profile (OC MAP)**](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP))
+### 1. [**Open Collections Metadata Application Profile (OC MAP)**](https://github.com/ubc-library/metadata-application-profile/wiki)
 
-1.1 [Introduction](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#11-introduction)
+1.1 [Introduction](https://github.com/ubc-library/metadata-application-profile/wiki#11-introduction)
 
-1.2 [Alignment with other data models](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#11-alignment-with-other-data-models)
+1.2 [Alignment with other data models](https://github.com/ubc-library/metadata-application-profile/wiki#12-alignment-with-other-data-models)
 
-1.3 [Namespaces](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#13-namespaces)
+1.3 [Namespaces](https://github.com/ubc-library/metadata-application-profile/wiki#13-namespaces)
 
-1.4 [Core classes](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#14-core-classes)
+1.4 [Core classes](https://github.com/ubc-library/metadata-application-profile/wiki#14-core-classes)
 
-1.5 [Other local classes](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#15-other-local-classes)
+1.5 [Other local classes](https://github.com/ubc-library/metadata-application-profile/wiki#15-other-local-classes)
 
-1.6 [Annotation Classes](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#16-annotation-classes)
+1.6 [Annotation Classes](https://github.com/ubc-library/metadata-application-profile/wiki#16-annotation-classes)
 
 ***
 
