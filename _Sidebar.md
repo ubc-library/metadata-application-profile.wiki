@@ -81,3 +81,5 @@
    4.3 [DSpace](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#dspace)
 
    4.4 [Dataverse](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#dataverse)
+
+   4.5 [DataCite Schema](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#datacite-schema-mapping)
