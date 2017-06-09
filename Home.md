@@ -14,6 +14,8 @@ Welcome to the metadata-application-profile wiki!
 
 1.6 [Annotation Classes](https://github.com/ubc-library/metadata-application-profile/wiki/1.-Open-Collections-Metadata-Application-Profile-(OC-MAP)#16-annotation-classes)
 
+***
+
 ### 2. [**OC MAP Classes and Properties**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties)
 
 2.1 [**Core Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#21-core-classes)
@@ -72,7 +74,11 @@ Welcome to the metadata-application-profile wiki!
 
 2.4.3 [cnt:ContentAsText](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#243-cntcontentastext)
 
+***
+
 ### 3. [**Search indexing and display of properties in OC**](https://github.com/ubc-library/metadata-application-profile/wiki/3.-Search-indexing-and-display-of-properties-in-OC)
+
+***
 
 ### 4. [**Crosswalks to repositories**](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories)
 
