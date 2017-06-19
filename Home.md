@@ -22,7 +22,7 @@ The OC MAP incorporates classes and elements from the following namespaces.
 | fi | http://www.fao.org/fi/figis/devcon/fimes/doc/index.html# | Fisheries Metadata Element Set (FiMES) |
 | rdf | http://www.w3.org/1999/02/22-rdf-syntax-ns# | Resource Description Framework Syntax |
 | rdfs | https://www.w3.org/2000/01/rdf-schema# | Resource Description Framework Schema |
-| oa | http://www.openannotation.org/spec/core/ | Open Annotation Data Model |
+| oa | http://www.w3.org/ns/oa# | The Web Annotation Data Model |
 | oc | http://open.library.ubc.ca/terms# | Open Collections Metadata Application Profile, version 1.0 |
 | ore | http://www.openarchives.org/ore/terms/ | OAI-ORE terms vocabulary |
 | skos | https://www.w3.org/2004/02/skos/ | Simple Knowledge Organization System (SKOS) |
