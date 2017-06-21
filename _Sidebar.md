@@ -12,6 +12,8 @@
 
 1.6 [Annotation Classes](https://github.com/ubc-library/metadata-application-profile/wiki#16-annotation-classes)
 
+1.7 [Data Model Changes](https://github.com/ubc-library/metadata-application-profile/wiki#17-data-model-changes)
+
 ***
 
 ### 2. [**OC MAP Classes and Properties**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties)
