@@ -14,7 +14,6 @@ The OC MAP incorporates classes and elements from the following namespaces.
 
 | Prefix | Namespace | Description |
 |-----------|----------------------------------------------------------|------------------------------------------------------------|
-| cnt | http://www.w3.org/2011/content# | Representing Content in RDF |
 | dc | http://purl.org/dc/elements/1.1/ | Dublin Core Elements |
 | dcterms | http://purl.org/dc/terms/ | Dublin Core Terms |
 | dpla | https://dp.la/info/developers/map/ | DPLA Metadata Application Profile, version 4.0 |
