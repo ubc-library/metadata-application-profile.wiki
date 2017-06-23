@@ -92,4 +92,4 @@
 
 4.5 [DataCite Schema](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#45-datacite-schema-mapping)
 
-4.6 [Schema.org Mapping](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories-and-schemas#46-schemaorg-mapping)
+4.6 [Schema.org](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories-and-schemas#46-schemaorg)
