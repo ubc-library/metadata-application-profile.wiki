@@ -72,14 +72,14 @@ A final local class contains administrative metadata used for digital preservati
 
 ## 1.6 Annotation classes
 
-Like the DPLA MAP, the OC MAP uses the [W3C’s February 2013 Open Annotation Data Model](http://www.openannotation.org/spec/core/20130208/index.html) to represent annotations (superseded February 23, 2017 by the [W3C Web Annotation Data Model](https://www.w3.org/TR/2017/REC-annotation-model-20170223/)). All annotations are contained in the locally-defined class oc:AnnotationContainer, and the property oc:annotation is used to identify an annotation containing the full text associated with a resource.  This usage is illustrated in Figure 2, below. For more information on use of the Open Annotation model, users should consult Appendix A of the [DPLA Metadata Application Profile, v4](https://dp.la/info/wp-content/uploads/2015/03/MAPv4.pdf)
+Like the DPLA MAP, the OC MAP uses the [W3C’s February 2017 Web Annotation Data Model](https://www.w3.org/TR/2017/REC-annotation-model-20170223/) to represent annotations. All annotations are contained in the locally-defined class oc:AnnotationContainer, and the property oc:annotation is used to identify an annotation containing the full text associated with a resource.  This usage is illustrated in Figure 2, below. For more information on use of the Open Annotation model, users should consult Appendix A of the [DPLA Metadata Application Profile, v4](https://dp.la/info/wp-content/uploads/2015/03/MAPv4.pdf)
 
 [[[/images/annotation.png|annotation class img]]](https://github.com/ubc-library/metadata-application-profile/wiki/images/annotation.png)
 
 | Class | Usage |
 |------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [**oc:AnnotationContainer**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#241-ocannotationcontainer) | This locally-created container class brings together multiple annotations that apply to an item. It also provides access to the full text of an item. |
-| [**oa:Annotation**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#242-oaannotation) | The class for annotations from the Open Annotation Data Model. |
+| [**oa:Annotation**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#242-oaannotation) | The class for annotations from the Web Annotation Data Model. |
 | [**oa:TextualBody**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#243-oatextualbody) | Used in conjunction with oa:Annotation to embed text. |
 
 ## 1.7 Data Model Changes
