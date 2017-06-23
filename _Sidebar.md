@@ -80,7 +80,7 @@
 
 ***
 
-### 4. [**Crosswalks to repositories**](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories)
+### 4. [**Crosswalks to repositories and schemas**](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories)
 
 4.1 [AtoM](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#41-atom)
 
