@@ -72,7 +72,7 @@
 
 2.4.2 [oa:Annotation](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#242-oaannotation)
 
-2.4.3 [cnt:ContentAsText](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#243-cntcontentastext)
+2.4.3 [oa:TextualBody](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#243-oatextualbody)
 
 ***
 
