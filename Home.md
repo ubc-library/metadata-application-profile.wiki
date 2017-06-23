@@ -80,7 +80,7 @@ Like the DPLA MAP, the OC MAP uses the [W3C’s February 2013 Open Annotation Da
 |------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | [**oc:AnnotationContainer**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#241-ocannotationcontainer) | This locally-created container class brings together multiple annotations that apply to an item. It also provides access to the full text of an item. |
 | [**oa:Annotation**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#242-oaannotation) | The class for annotations from the Open Annotation Data Model. |
-| [**cnt:ContentAsText**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#243-cntcontentastext) | Used in conjunction with oa:Annotation to embed text. |
+| [**oa:TextualBody**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#243-cntcontentastext) | Used in conjunction with oa:Annotation to embed text. |
 
 ## 1.7 Data Model Changes
 
