@@ -72,7 +72,7 @@ A final local class contains administrative metadata used for digital preservati
 
 ## 1.6 Annotation classes
 
-Like the DPLA MAP, the OC MAP uses the [W3C’s February 2017 Web Annotation Data Model](https://www.w3.org/TR/2017/REC-annotation-model-20170223/) to represent annotations. All annotations are contained in the locally-defined class oc:AnnotationContainer, and the property oc:annotation is used to identify an annotation containing the full text associated with a resource.  This usage is illustrated in Figure 2, below. For more information on use of the Open Annotation model, users should consult Appendix A of the [DPLA Metadata Application Profile, v4](https://dp.la/info/wp-content/uploads/2015/03/MAPv4.pdf)
+Like the DPLA MAP, the OC MAP uses the [W3C’s February 2017 Web Annotation Data Model](https://www.w3.org/TR/2017/REC-annotation-model-20170223/) to represent annotations. All annotations are contained in the locally-defined class oc:AnnotationContainer, and the property oc:annotation is used to identify an annotation containing the full text associated with a resource.  This usage is illustrated in the figure below. For more information on use of the Open Annotation model, users should consult Appendix A of the [DPLA Metadata Application Profile, v4](https://dp.la/info/wp-content/uploads/2015/03/MAPv4.pdf)
 
 [[[/images/annotation.png|annotation class img]]](https://github.com/ubc-library/metadata-application-profile/wiki/images/annotation.png)
 
