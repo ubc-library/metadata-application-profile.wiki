@@ -80,16 +80,16 @@
 
 ***
 
-### 4. [**Crosswalks to repositories and schemas**](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories)
+### 4. [**Crosswalks to repositories and schemas**](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories-and-schemas)
 
-4.1 [AtoM](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#41-atom)
+4.1 [AtoM](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories-and-schemas#41-atom)
 
-4.2 [CDM](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#42-contentdm)
+4.2 [CDM](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories-and-schemas#42-contentdm)
 
-4.3 [DSpace](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#43-dspace)
+4.3 [DSpace](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories-and-schemas#43-dspace)
 
-4.4 [Dataverse](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#44-dataverse)
+4.4 [Dataverse](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories-and-schemas#44-dataverse)
 
-4.5 [DataCite Schema](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories#45-datacite-schema-mapping)
+4.5 [DataCite Schema](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories-and-schemas#45-datacite-schema-mapping)
 
 4.6 [Schema.org](https://github.com/ubc-library/metadata-application-profile/wiki/4.-Crosswalks-to-repositories-and-schemas#46-schemaorg)
