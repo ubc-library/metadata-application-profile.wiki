@@ -26,7 +26,7 @@ The OC MAP incorporates classes and elements from the following namespaces.
 | ore | http://www.openarchives.org/ore/terms/ | OAI-ORE terms vocabulary |
 | skos | https://www.w3.org/2004/02/skos/ | Simple Knowledge Organization System (SKOS) |
 | wgs84_pos | http://www.w3.org/2003/01/geo/wgs84_pos# | WGS84 Geo Positioning |
-| vivo | https://vivoweb.org/ontology/core | VIVO-ISF Ontology, version 1.6 |
+| vivo | http://vivoweb.org/ontology/core | VIVO-ISF Ontology, version 1.6 |
 
 
 ## 1.4 Core classes
