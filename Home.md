@@ -16,6 +16,7 @@ The OC MAP incorporates classes and elements from the following namespaces.
 |-----------|----------------------------------------------------------|------------------------------------------------------------|
 | bibo | http://purl.org/ontology/bibo/ | The Bibliographic Ontology |
 | dc | http://purl.org/dc/elements/1.1/ | Dublin Core Elements |
+| dcmitype | http://dublincore.org/documents/2000/07/11/dcmi-type-vocabulary/ | DCMI Type Vocabulary |
 | dcterms | http://purl.org/dc/terms/ | Dublin Core Terms |
 | dpla | https://dp.la/info/developers/map/ | DPLA Metadata Application Profile, version 4.0 |
 | edm | http://www.europeana.eu/schemas/edm/ | Europeana Data Model, version 2.3 |
