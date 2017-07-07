@@ -18,7 +18,7 @@ The OC MAP incorporates classes and elements from the following namespaces.
 | dc | http://purl.org/dc/elements/1.1/ | Dublin Core Elements |
 | dcmitype | http://dublincore.org/documents/2000/07/11/dcmi-type-vocabulary/ | DCMI Type Vocabulary |
 | dcterms | http://purl.org/dc/terms/ | Dublin Core Terms |
-| dpla | https://dp.la/info/developers/map/ | DPLA Metadata Application Profile, version 4.0 |
+| dpla | http://dp.la/info/developers/map/ | DPLA Metadata Application Profile, version 4.0 |
 | edm | http://www.europeana.eu/schemas/edm/ | Europeana Data Model, version 2.3 |
 | fi | http://www.fao.org/fi/figis/devcon/fimes/doc/index.html# | Fisheries Metadata Element Set (FiMES) |
 | rdf | http://www.w3.org/1999/02/22-rdf-syntax-ns# | Resource Description Framework Syntax |
