@@ -64,7 +64,7 @@
 
 2.3.9 [vivo:EducationalProcess](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#239-vivoeducationalprocess)
 
-2.3.10 [bibo:ThesisDegree](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#2310-bibothesis)
+2.3.10 [bibo:Thesis](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#2310-bibothesis)
 
 **2.4** [**Annotation Classes**](https://github.com/ubc-library/metadata-application-profile/wiki/2.-OC-MAP-Classes-and-Properties#24-annotation-classes)
 
